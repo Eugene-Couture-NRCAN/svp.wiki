@@ -22,7 +22,7 @@ The SVP has been used to:
 * Conduct converter component reliability experiments<sup>[6](#Reliability)</sup>
 * As a DERMS for voltage regulation experiments<sup>[7](#ESC)</sup> and DERMS for cybersecurity simulation environments<sup>[8](#cyber)</sup>
 
-Want to know if your lab hardware has support in the SVP?  Check the [[1. Typical SVP application Smart Inverter test bench control]] or look through the code in the [SVP Energy Lab](https://github.com/sunspec/svp_energy_lab/tree/dev37/Lib/svpelab).
+Want to know if your lab hardware has support in the SVP?  Look through the code in the [SVP Energy Lab](https://github.com/sunspec/svp_energy_lab/tree/dev37/Lib/svpelab).
 
 ### Installation
 
