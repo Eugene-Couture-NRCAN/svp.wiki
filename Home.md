@@ -34,7 +34,7 @@ Look at the [[4. Run an already existing test or suite]] instructions.
 
 ### Writing Scripts/Drivers
 
-Look into the wiki section of Scripts, Tests and Suites + Drivers repositeries.
+Look into the wiki section of Scripts, Tests and Suites + Drivers repositories.
 
 **Footnotes**:
 
