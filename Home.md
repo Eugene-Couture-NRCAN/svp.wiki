@@ -5,7 +5,7 @@
 
 The System Validation Platform (SVP) is a open-source Python tool used to automate laboratory experiments with multiple, interoperable devices.  
 
-The software platform includes the ability to script actions for multiple hardware devices using a library of device drivers and abstraction layers. Abstraction layers and drivers have been created for PV simulators, grid simulators, distributed energy resources (DER), data acquisition systems, hardware-in-the-loop systems, load banks, and switches [SVP Energy Lab](https://github.com/jayatsandia/svp_energy_lab/tree/master/Lib/svpelab). This architecture allows the same test logic (SVP scripts) to be run at multiple laboratories with different equipment.
+The software platform includes the ability to script actions for multiple hardware devices using a library of device drivers and abstraction layers. Abstraction layers and drivers have been created for PV simulators, grid simulators, distributed energy resources (DER), data acquisition systems, hardware-in-the-loop systems, load banks, and switches [SVP Energy Lab](https://github.com/sunspec/svp_energy_lab/tree/dev37/Lib/svpelab). This architecture allows the same test logic (SVP scripts) to be run at multiple laboratories with different equipment.
 
 ### Background 
 The software was originally developed under a Cooperative Research and Development Agreement (CRADA) between Sandia National Laboratories and SunSpec Alliance<sup>[1](#PVSC_automation)</sup>. This platform has since been expanded by the [ISGAN](https://www.iea-isgan.org/) [Smart Grid International Research Facility Network (SIRFN)](https://www.iea-isgan.org/our-work3/wg_5/) to include a range of equipment drivers and test scripts for conducting DER interoperability and electrical characterization experiments. 
@@ -22,7 +22,7 @@ The SVP has been used to:
 * Conduct converter component reliability experiments<sup>[6](#Reliability)</sup>
 * As a DERMS for voltage regulation experiments<sup>[7](#ESC)</sup> and DERMS for cybersecurity simulation environments<sup>[8](#cyber)</sup>
 
-Want to know if your lab hardware has support in the SVP?  Check the [[1. Typical SVP application Smart Inverter test bench control]] or look through the code in the [SVP Energy Lab](https://github.com/jayatsandia/svp_energy_lab/tree/master/Lib/svpelab).
+Want to know if your lab hardware has support in the SVP?  Check the [[1. Typical SVP application Smart Inverter test bench control]] or look through the code in the [SVP Energy Lab](https://github.com/sunspec/svp_energy_lab/tree/dev37/Lib/svpelab).
 
 ### Installation
 
@@ -34,7 +34,7 @@ Look at the [[4. Run an already existing test or suite]] instructions.
 
 ### Writing Scripts/Drivers
 
-See the descriptions of each in the side panel. 
+Look into the wiki section of Scripts, Tests and Suites + Drivers repositeries.
 
 **Footnotes**:
 
