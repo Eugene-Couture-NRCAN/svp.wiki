@@ -1,6 +1,6 @@
 [[Home]]
 
-[[1. Typical SVP application Smart Inverter test bench control]]
+[[1. Typical SVP application]]
 
 [[2. SVP Overview]]
 
