@@ -35,7 +35,7 @@ Look at the [[4. Run an already existing test or suite]] instructions.
 
 ### Writing Scripts/Drivers
 
-Look into the wiki section of Scripts, Tests and Suites + Drivers repositories.
+Look into the wiki section of Scripts, Tests and Suites + Drivers repositories (find link in [OpenSVP](https://github.com/sunspec/svp)).
 
 **Footnotes**:
 
