@@ -3,7 +3,7 @@
 
 # System Validation Platform
 
-The System Validation Platform (SVP) is a open-source Python tool used to automate laboratory experiments with multiple, interoperable devices.  
+The System Validation Platform (SVP) is an open-source Python tool used to automate laboratory experiments with multiple, interoperable devices.  
 
 The software platform includes the ability to script actions for multiple hardware devices using a library of device drivers and abstraction layers. Abstraction layers and drivers have been created for PV simulators, grid simulators, distributed energy resources (DER), data acquisition systems, hardware-in-the-loop systems, load banks, and switches [SVP Energy Lab](https://github.com/sunspec/svp_energy_lab/tree/dev37/Lib/svpelab). This architecture allows the same test logic (SVP scripts) to be run at multiple laboratories with different equipment.
 
@@ -21,6 +21,7 @@ The SVP has been used to:
 * Perform DER interoperability experiments<sup>[5](#IOP)</sup>
 * Conduct converter component reliability experiments<sup>[6](#Reliability)</sup>
 * As a DERMS for voltage regulation experiments<sup>[7](#ESC)</sup> and DERMS for cybersecurity simulation environments<sup>[8](#cyber)</sup>
+* As a testing platform for a electromagnetic transient model of a DER <sup>[9](#SIL1) [10](#SIL2) [11](#SIL3)</sup>
 
 Want to know if your lab hardware has support in the SVP?  Look through the code in the [SVP Energy Lab](https://github.com/sunspec/svp_energy_lab/tree/dev37/Lib/svpelab).
 
@@ -53,4 +54,11 @@ Look into the wiki section of Scripts, Tests and Suites + Drivers repositories.
 <a name="ESC"><sup>7</sup></a>J. Johnson et al., "[Distribution Voltage Regulation Using Extremum Seeking Control With Power Hardware-in-the-Loop](https://ieeexplore.ieee.org/abstract/document/8478426)," in IEEE Journal of Photovoltaics, vol. 8, no. 6, pp. 1824-1832, Nov. 2018.
 
 <a name="cyber"><sup>8</sup></a>J. Johnson, I. Onunkwo, P. Cordeiro, B.J. Wright, N. Jacobs and C. Lai, "[Assessing DER network cybersecurity defences in a power-communication co-simulation environment](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/iet-cps.2019.0084)," IET Cyber-Physical Systems: Theory & Applications, 5, pp. 274-282, 2020.
+
+<a name="SIL1"><sup>9</sup></a>N. Ninad, E. D. Couture, and E. Apablaza-Arancibia, "[Validating IEEE 1547 Capabilities of DER Inverter Model using a Real-time Simulated Inverter Laboratory Testbed](https://doi.org/10.1109/SEGE55279.2022.9889756)," presented at the 10th International Conference on Smart Energy Grid Engineering, Oshawa, Canada, Aug. 2022.
+
+<a name="SIL2"><sup>9</sup></a>N. Ninad and E. D. Couture, "[Assessment of a DER Inverter Model for IEEE 1547 Ride-Through Requirements Using a Model in the Loop Testbed](https://doi.org/10.1109/PVSC48320.2023.10359898)," in 2023 IEEE 50th Photovoltaic Specialists Conference (PVSC) San Juan, PR, USA: IEEE, Jun. 2023, pp. 1–6. doi: [10.1109/PVSC48320.2023.10359898].
+
+<a name="SIL3"><sup>10</sup></a>E. D. Couture and N. Ninad, "[Demonstration of a Simulated Inverter Laboratory Using Unintentional Islanding Tests from IEEE 1547.1](https://doi.org/10.1109/PVSC57443.2024.10749546)," in 2024 IEEE 52nd Photovoltaic Specialist Conference (PVSC), Seattle, WA, USA: IEEE, Jun. 2024, pp. 0075–0080. doi: [10.1109/PVSC57443.2024.10749546].
+
 
